@@ -2,6 +2,8 @@
 
 你好，GitHub！这是我用 Git 管理的第一个项目。
 
+这是我第一次在本地修改 README，然后用 `git commit` + `git push` 把它同步到 GitHub。
+
 ## 我学到了什么
 
 - Git 是一个版本控制工具
