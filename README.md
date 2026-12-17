@@ -16,3 +16,7 @@
 
 仓库地址：<https://github.com/yangkevin888888-create/github-first-try>
 
+cd /Users/kevinyang/Documents/deepseek-harness/default-workspace/github-first-try
+git add README.md
+git commit -m "我的第二条修改"
+git push
