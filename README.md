@@ -12,4 +12,7 @@
 
 - [x] 创建第一个仓库
 - [x] 完成第一次提交
-- [ ] 把仓库推送到 GitHub
+- [x] 把仓库推送到 GitHub
+
+仓库地址：<https://github.com/yangkevin888888-create/github-first-try>
+
